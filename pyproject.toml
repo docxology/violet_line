@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "violet_line"
-version = "0.6.0"
+version = "2026.12.29"
 description = "Check a project's affected-party consent records against declared documentation rules"
 readme = "README.md"
 authors = [{name = "Daniel Ari Friedman", email = "daniel@activeinference.institute"}]

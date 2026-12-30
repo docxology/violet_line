@@ -1,6 +1,6 @@
 # Versioning and releases — violet_line
 
-Version 0.6.0 is consistent across `pyproject.toml`, `src/violet_line/version.py` (re-exported as `violet_line.__version__`), `CITATION.cff`, `docs/manuscript/config.yaml`, and `CHANGELOG.md`.
+New development uses CalVer (`YYYY.MM.DD[.N]`). Version 2026.12.29 is consistent across `pyproject.toml`, `src/violet_line/version.py` (re-exported as `violet_line.__version__`), `CITATION.cff`, `docs/manuscript/config.yaml`, and `CHANGELOG.md`.
 
 ## Check consistency
 
@@ -12,7 +12,7 @@ python scripts/check_versioning.py --root .
 
 1. Update the version in every manifest listed above and add a dated
    Keep-a-Changelog heading under `CHANGELOG.md` (keep `## [Unreleased]`).
-2. Add release notes under `docs/releases/v<version>.md`.
+2. For publication, replace the unreleased status with confirmed release metadata. Add release notes under `docs/releases/v<version>.md`.
 3. Run the test suite and `python scripts/check_versioning.py --root .`.
 4. Run `python scripts/standard_manuscript.py --root . --validate-only` and, when API
    docs are generated, `python scripts/build_api_docs.py --check`.

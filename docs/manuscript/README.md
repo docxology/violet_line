@@ -6,7 +6,7 @@ Start with [native figure preparation and the pinned renderer runbook](../public
 
 The [project adapter](../publication.md#project-adapter) is a separate local route that calls the template rendering library directly.
 
-The current working paper is version 0.6.0, dated December 24, 2026, with no
+The current working paper is version 2026.12.29, dated December 29, 2026, with no
 version DOI minted for this edition. The retained preview evidence covers the
 registered Template runner and its validation receipt. Bind a new edition to
 the route and revisions that actually produced it.

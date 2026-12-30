@@ -2,8 +2,8 @@
   "line_id": "violet_line",
   "native_status": "UNACCOUNTED",
   "registry_digest": "d049774c40e6009ab9241dd4704c34ffbfc2b1b7617c333a9d900a7ae64b0f60",
-  "registry_version": "0.6.0",
-  "report_ref": "e75910e4ebade4f2def556380eb90da53c0a0e5a7cf5aac648a104f105d2d277",
+  "registry_version": "2026.12.29",
+  "report_ref": "a468975461d3e179c9d2ac200a610354c41c5da461c07fd45064ad909e36b839",
   "review_date": "2026-10-20",
   "schema_version": "line.report-envelope/1.0",
   "scope_and_nonclaims": [

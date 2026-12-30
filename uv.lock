@@ -303,7 +303,7 @@ wheels = [
 
 [[package]]
 name = "violet-line"
-version = "0.6.0"
+version = "2026.12.29"
 source = { editable = "." }
 
 [package.dev-dependencies]

@@ -8,8 +8,8 @@
 - **Type:** Active publication-target manuscript (9 section files, five embedded non-cover figure plates)
 - **Status file purpose:** Tracks publication-readiness of the manuscript content in this directory.
 
-- **Current revision:** The current working paper is version 0.6.0, dated
-  December 24, 2026, per `config.yaml`; no version DOI is minted for this
+- **Current revision:** The current working paper is version 2026.12.29, dated
+  December 29, 2026, per `config.yaml`; no version DOI is minted for this
   edition. The prior 0.5.0 edition remains citable at its version DOI and the
   0.1.0 historical paper remains separately citable. The
   [decision contract](../decision_contract.md) governs the review and the

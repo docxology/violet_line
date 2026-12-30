@@ -93,7 +93,7 @@ footer height from the legend rows.
 history, dates, migration and identity. `privacy.md` bounds public/restricted
 views. `claim_test_map.md` names executable positive and adversarial cases.
 
-Package 0.6.0 produces native assessment/evaluator 3.0, submission 2, shared
+Package 2026.12.29 produces native assessment/evaluator 3.0, submission 2, shared
 envelope 1, and scope export `violet.scope-notice/1.1`; package and schema
 versions are not interchangeable. Review identity binds the registry,
 normalized history and exact source bytes where available. Envelopes require
@@ -159,6 +159,6 @@ emit the authored `alt_text`, without an `alt` alias. The manuscript's
 properties remain native; the metadata cutover does not change report/evaluator
 identities or the disclosure boundary.
 
-For the 0.6.0 working edition, no version DOI is minted. Keep the prior 0.5.0
+For the 2026.12.29 working edition, no version DOI is minted. Keep the prior 0.5.0
 edition DOI historical and never fabricate a current version DOI. Historical
 release packets, consumer fixtures, and prior receipts remain unchanged.

@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [2026.12.29] (planned)
+
+### Changed
+
+- Use calendar versions for new development. Existing release tags, dates and archive identifiers stay with their original editions.
+
 ## 0.6.0 — 2026-12-24
 
 - Harden the native review contract: reject malformed envelope identities,
