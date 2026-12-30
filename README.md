@@ -105,7 +105,7 @@ with `LINE_SET_SIBLINGS` empty, and wheel and sdist installation checks.
 
 See the [documentation index](docs/README.md), [API guide](docs/api/README.md),
 [edition guide](docs/publication.md), and [release index](docs/releases/README.md)
-for qualification and edition history. The December 24, 2026 edition is version
+for qualification and edition history. Development version 2026.12.29 has no assigned version DOI. The December 24, 2026 edition is version
 0.6.0. The prior December 10, 2026 working paper is version 0.5.0; its version
 DOI is `10.5281/zenodo.25069476`. The earlier working paper version 0.1.0 was
 issued September 18, 2026 with version DOI `10.5281/zenodo.22833488`. The

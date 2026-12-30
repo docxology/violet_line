@@ -8,6 +8,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from violet_line import __version__
+
 
 ROOT = Path(__file__).resolve().parents[1]
 SCRIPTS = ROOT / "scripts"
@@ -96,7 +98,9 @@ def test_check_versioning_resolves_reexport_and_manuscript_version(
     version_file = root / "src/violet_line/version.py"
     original_version = version_file.read_text(encoding="utf-8")
     version_file.write_text(
-        original_version.replace('__version__ = "0.6.0"', '__version__ = "0.6.1"', 1),
+        original_version.replace(
+            f'__version__ = "{__version__}"', '__version__ = "0.6.1"', 1
+        ),
         encoding="utf-8",
     )
     bad_package = _run("check_versioning.py", "--root", str(root), root=root)
@@ -107,7 +111,7 @@ def test_check_versioning_resolves_reexport_and_manuscript_version(
     config = root / "docs/manuscript/config.yaml"
     original_config = config.read_text(encoding="utf-8")
     config.write_text(
-        original_config.replace('version: "0.6.0"', 'version: "0.6.1"', 1),
+        original_config.replace(f'version: "{__version__}"', 'version: "0.6.1"', 1),
         encoding="utf-8",
     )
     bad_manuscript = _run("check_versioning.py", "--root", str(root), root=root)

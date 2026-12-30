@@ -36,7 +36,7 @@ CI runs the commands above in `.github/workflows/`.
 
 ## Expected results
 
-Version 0.6.0 is consistent across `pyproject.toml`, `src/violet_line/version.py` (re-exported as `violet_line.__version__`), `CITATION.cff`, `docs/manuscript/config.yaml`, and `CHANGELOG.md`. The manuscript validator reports all checks passing;
+Version 2026.12.29 is consistent across `pyproject.toml`, `src/violet_line/version.py` (re-exported as `violet_line.__version__`), `CITATION.cff`, `docs/manuscript/config.yaml`, and `CHANGELOG.md`. The manuscript validator reports all checks passing;
 the repository-standard tests pass; the repository's own test suite passes as
 recorded in its CI or local run. Do not hand-edit generated artifacts such as
 `docs/api/index.md` or `output/manuscript/render_manifest.json`.

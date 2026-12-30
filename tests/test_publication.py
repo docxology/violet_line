@@ -31,11 +31,10 @@ def test_publication_consistency_and_negative_controls(tmp_path):
 
     citation = tmp_path / "CITATION.cff"
     original = citation.read_text(encoding="utf-8")
-    changed = re.sub(
-        r'(?m)^(  date-released: )"[^"]+"',
-        r'\1"2025-01-01"',
-        original,
-        count=1,
+    changed = original.replace(
+        "preferred-citation:\n",
+        'preferred-citation:\n  date-released: "2025-01-01"\n',
+        1,
     )
     assert changed != original
     citation.write_text(changed, encoding="utf-8")
@@ -127,6 +126,33 @@ def test_publication_consistency_and_negative_controls(tmp_path):
     assert any("claim-to-test" in issue for issue in publication_issues(tmp_path))
 
 
+def test_planned_edition_separates_revision_and_publication(tmp_path):
+    _copy_publication_tree(tmp_path)
+    config = tmp_path / "docs/manuscript/config.yaml"
+    source = config.read_text()
+    day = "-".join(__version__.split(".")[:3])
+    config.write_text(source.replace(day, "2001-01-02"))
+    assert "invalid planned edition metadata" in publication_issues(tmp_path)
+    config.write_text(
+        source.replace('release_status: "unreleased"', 'release_status: "released"')
+    )
+    assert "metadata mismatch: release date" in publication_issues(tmp_path)
+    assert "metadata mismatch: .zenodo.json publication_date" in publication_issues(
+        tmp_path
+    )
+    citation = tmp_path / "CITATION.cff"
+    citation.write_text(
+        citation.read_text().replace(
+            "preferred-citation:\n", f'preferred-citation:\n  date-released: "{day}"\n'
+        )
+    )
+    meta = tmp_path / ".zenodo.json"
+    meta.write_text(
+        json.dumps(dict(json.loads(meta.read_text()), publication_date=day))
+    )
+    assert not publication_issues(tmp_path)
+
+
 def test_manuscript_figure_and_claim_controls(tmp_path):
     _copy_publication_tree(tmp_path)
     assert not publication_issues(tmp_path)
@@ -199,8 +225,8 @@ def test_codemeta_metadata_is_complete():
     assert codemeta["license"] == "https://spdx.org/licenses/Apache-2.0"
     assert codemeta["codeRepository"] == "https://github.com/docxology/violet_line"
     assert codemeta["description"].endswith("governing process.")
-    assert codemeta["datePublished"] == "2026-12-24"
-    assert codemeta["dateModified"] == "2026-12-24"
+    assert "datePublished" not in codemeta
+    assert codemeta["dateModified"] == "-".join(__version__.split(".")[:3])
     assert "2026-12-26" not in json.dumps(codemeta)
 
 

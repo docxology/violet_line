@@ -4,6 +4,7 @@ import subprocess
 
 import pytest
 
+from violet_line import __version__
 from violet_line.release_report import release_packet, write_release_packet
 
 
@@ -92,7 +93,7 @@ def test_packet_derives_counts_and_artifact_hashes(tmp_path):
 def test_write_release_packet_uses_supplied_root(tmp_path):
     receipts(tmp_path)
     relative = write_release_packet(tmp_path)
-    assert relative == "docs/releases/v0.6.0.md"
+    assert relative == f"docs/releases/v{__version__}.md"
     content = (tmp_path / relative).read_text(encoding="utf-8")
     assert "2 passed" in content
 

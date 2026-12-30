@@ -1,8 +1,8 @@
 paper:
   title: "Violet Line: Reviewing Records of Affected-Party Consent"
   subtitle: "A dated check of the declared roster, statements, and uses"
-  version: "0.6.0"
-  date: "2026-12-24"
+  version: "2026.12.29"
+  date: "2026-12-29"
   cover:
     image: "../../output/figures/violet_line_cover.png"
     alt: "Three connected panels show the declared roster, dated kept statements and documentation findings. Party A's CONSENTED statement covers internal quotation. Party B has a DECLINED statement. The declared use names A only. The displayed ACCOUNTED outcome summarizes the satisfied rule findings and issues no permission."
@@ -14,7 +14,8 @@ authors:
     affiliation: "Active Inference Institute"
     corresponding: true
 publication:
-  doi: "10.5281/zenodo.22833487"
+  concept_doi: "10.5281/zenodo.22833487"
+  release_status: "unreleased"
   prior_version_doi: "10.5281/zenodo.25069476"
   repository_url: "https://github.com/docxology/violet_line"
 keywords:

@@ -8,10 +8,10 @@ explains which documentary obligations are satisfied and which need attention.
 Permission remains a matter for the affected parties and the governing process
 [@prop:not-permission].
 
-This working paper is the December 24, 2026 edition, version 0.6.0. Its prior
+This working paper is the December 29, 2026 development draft, version 2026.12.29. Its prior
 working-paper edition, version 0.5.0, was issued December 10, 2026 and remains
 citable at [its historical version DOI](https://doi.org/10.5281/zenodo.25069476).
-No version DOI is minted for this 0.6.0 edition; the publication family is
+No version DOI is minted for this 2026.12.29 edition; the publication family is
 identified by the [concept DOI](https://doi.org/10.5281/zenodo.22833487).
 
 ## Where the ledger fits

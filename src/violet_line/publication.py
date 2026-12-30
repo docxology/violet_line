@@ -186,15 +186,28 @@ def _version_issues(root: Path) -> list[str]:
         issues.append("version mismatch: CITATION.cff preferred-citation")
     if not paper_date:
         issues.append("missing manuscript paper.date")
-    if preferred.get("date-released") != paper_date:
+    publication = _direct_scalars(_section_lines(config_text, "publication"), 2)
+    planned = publication.get("release_status") == "unreleased"
+    if planned and (
+        not re.fullmatch(r"\d{4}\.\d{2}\.\d{2}(?:\.\d+)?", __version__)
+        or paper_date != "-".join(__version__.split(".")[:3])
+        or preferred.get("doi")
+        or publication.get("doi")
+    ):
+        issues.append("invalid planned edition metadata")
+    if (planned and "date-released" in preferred) or (
+        not planned and preferred.get("date-released") != paper_date
+    ):
         issues.append("metadata mismatch: release date")
     top_dates = [
         _unquote(match.group(1))
         for match in re.finditer(r"^date-released:\s*([^\n]+)$", citation_text, re.M)
     ]
-    if top_dates and top_dates != [paper_date]:
+    if top_dates and (planned or top_dates != [paper_date]):
         issues.append("metadata mismatch: release date")
-    if paper_date and metadata.get("publication_date") != paper_date:
+    if (planned and "publication_date" in metadata) or (
+        not planned and paper_date and metadata.get("publication_date") != paper_date
+    ):
         issues.append("metadata mismatch: .zenodo.json publication_date")
 
     preferred_doi = preferred.get("doi")

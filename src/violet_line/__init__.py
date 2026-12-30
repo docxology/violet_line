@@ -9,7 +9,7 @@ entry is a record of what someone said at a review date, not permission.
 
 from __future__ import annotations
 
-__version__ = "0.6.0"
+__version__ = "2026.12.29"
 
 from .enums import (
     ConsentState,

@@ -2,14 +2,16 @@
 
 ## GitHub edition history
 
+The December 24, 2026 edition retains version 0.6.0. Version 2026.12.29 is a development draft. Its revision date records an edit. It makes no claim to publication.
+
 The [release index](releases/README.md) records publication history and the
 relationship between the clean source and the earlier editions.
 
 For each new source release, verify metadata, tests, distribution
 installs, renders, and hashes on the commit selected for publication. The
-current working paper is version 0.6.0, dated December 24, 2026: its concept
+current working paper is version 2026.12.29, dated December 29, 2026: its concept
 DOI is `10.5281/zenodo.22833487`, the prior 0.5.0 version DOI is
-`10.5281/zenodo.25069476`, and no 0.6.0 version DOI has been minted. Obtain
+`10.5281/zenodo.25069476`, and no 2026.12.29 version DOI has been minted. Obtain
 an independent read-only audit of that complete diff. Repository-wide
 publication requires prior approval of the reachable history and associated
 GitHub surfaces. The exact candidate and disclosure decision belong in

@@ -6,13 +6,10 @@ authors:
     given-names: Daniel Ari
     orcid: "https://orcid.org/0000-0001-6232-9096"
     affiliation: "Active Inference Institute"
-version: 0.6.0
+version: "2026.12.29"
 identifiers:
   - type: url
     value: "https://github.com/docxology/violet_line"
-  - type: doi
-    value: "10.5281/zenodo.22833487"
-    description: "Publication family concept identifier"
 license: Apache-2.0
 repository-code: "https://github.com/docxology/violet_line"
 keywords:
@@ -28,9 +25,18 @@ preferred-citation:
       given-names: Daniel Ari
       orcid: "https://orcid.org/0000-0001-6232-9096"
       affiliation: "Active Inference Institute"
-  version: "0.6.0"
-  date-released: "2026-12-24"
+  version: "2026.12.29"
 references:
+  - type: report
+    title: "Violet Line: Reviewing Records of Affected-Party Consent"
+    authors:
+      - family-names: Friedman
+        given-names: Daniel Ari
+        orcid: "https://orcid.org/0000-0001-6232-9096"
+        affiliation: "Active Inference Institute"
+    version: "0.6.0"
+    date-released: "2026-12-24"
+    notes: "December 24, 2026 working paper. The family concept DOI is 10.5281/zenodo.22833487."
   - type: report
     title: "Violet Line: Reviewing Records of Affected-Party Consent"
     authors:
